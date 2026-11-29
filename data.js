@@ -2648,7 +2648,7 @@ const UPDATES = [
   }
 ];
 
-const TRENDING_REFRESHED_AT = "2026-11-29"; // updated by scripts/scan.mjs
+const TRENDING_REFRESHED_AT = "2026-11-29";
 const TRENDING = [
   {
     "name": "ChatGPT merges Chat and Work modes",
@@ -2802,7 +2802,7 @@ const TRENDING = [
   }
 ];
 
-const ISSUES_REFRESHED_AT = "2026-11-29"; // manually curated — see README
+const ISSUES_REFRESHED_AT = "2026-11-29";
 const ISSUES = [
   {
     "tool": "ChatGPT",
@@ -2833,12 +2833,12 @@ const ISSUES = [
 const SCAN_META = {
   "lastRun": "2026-11-29T05:58:29.180Z",
   "runType": "Automatic (weekly)"
-};
+}; // written by scripts/scan.mjs — untouched here
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
-  "lastRun": "2026-11-28T19:54:27.302Z"
-}; // written by scripts/inbox.mjs
+  "lastRun": "2026-11-29T07:04:28.025Z"
+};
 
 const NOTIFICATIONS = [
   {
