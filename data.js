@@ -2476,11 +2476,240 @@ const UPDATES = [
     "source": "https://www.vwd.ai/pulse/discovery-launch",
     "sourceType": "Official source",
     "reliability": "Reliable"
+  },
+  {
+    "id": 136,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2026-11-01",
+    "title": "Instagram engagement metrics added to Klear",
+    "summary": "Klear now includes Instagram Reposts, Shares, Replies, and Swipe Forward metrics for eligible public creators’ image posts, allowing users to see how audiences respond to creator content.",
+    "impact": "Gives media and marketing teams richer data on audience interaction on Instagram, supporting more informed content strategy and performance analysis.",
+    "overlap": [
+      "Instagram metrics",
+      "Audience engagement",
+      "Klear"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.meltwater.com/en/product-updates",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 137,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-06-09",
+    "title": "Keyword API v4 launched",
+    "summary": "Semrush released version 4 of its Keyword API, offering updated endpoints for retrieving keyword data, while previous Keyword Reports API methods are deprecated but remain operational temporarily.",
+    "impact": "Marketing and SEO teams can leverage the newer API version to obtain more current keyword metrics and integrate them into their workflows, enhancing automation and analysis.",
+    "overlap": [
+      "Keyword API",
+      "SEO data",
+      "API v4"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://developer.semrush.com/api/v4/introduction/release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 138,
+    "tool": "Siftsy",
+    "category": "Social Intelligence",
+    "date": "2019-02-19",
+    "title": "Broader email customization capabilities",
+    "summary": "The February 2019 update added broader email customization capabilities, allowing users to tailor email content and formatting more extensively within the platform.",
+    "impact": "Marketing teams can personalize outreach at scale, improving engagement and campaign effectiveness.",
+    "overlap": [
+      "Email customization",
+      "Communication",
+      "Personalization"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://support.signix.com/product-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 139,
+    "tool": "Siftsy",
+    "category": "Social Intelligence",
+    "date": "2019-04-12",
+    "title": "Improved document‑deletion responsiveness for high‑task documents",
+    "summary": "The April 12 2019 patch improves system responsiveness when deleting a document that has many assigned tasks within a transaction, fixing a performance regression introduced in Release 155.",
+    "impact": "Reduces latency for workflow cleanup, helping teams maintain efficient task management and faster turnaround on campaigns.",
+    "overlap": [
+      "Performance",
+      "Document management",
+      "Task handling"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://support.signix.com/product-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 140,
+    "tool": "Siftsy",
+    "category": "Social Intelligence",
+    "date": "2015-03-01",
+    "title": "Signing experience UI enhancements for multi‑screen usability",
+    "summary": "The Spring 2015 product update introduced major signing‑experience enhancements, including modernized UI elements, better usability on large and small screens, and the elimination of redundant clicks, improving the overall signing workflow.",
+    "impact": "Provides a smoother, faster signing process across devices, which can accelerate approval cycles for marketing assets.",
+    "overlap": [
+      "Signing UI",
+      "Usability",
+      "Cross‑device"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://support.signix.com/product-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 141,
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-11-23",
+    "title": "GPT‑6.2 rolls out in the Chat tab for Plus, Pro, Business and Enterprise tiers",
+    "summary": "OpenAI began globally rolling out GPT‑6.2, a model optimized for the Chat tab that improves complex instruction handling, image understanding (71.7% accuracy), web‑search performance, and teen safety compliance, available to Plus, Pro, Business and Enterprise users.",
+    "impact": "The upgraded model can generate more accurate, nuanced content and better analyze visual and web data, giving media and marketing teams richer insights and higher‑quality copy.",
+    "overlap": [
+      "GPT-6.2",
+      "image understanding",
+      "enhanced web browsing"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 142,
+    "tool": "VwD",
+    "category": "Media Intelligence",
+    "date": "2026-10-01",
+    "title": "New filter dimensions added to Creator Discovery",
+    "summary": "Creator Discovery now lets users refine search results by platform, industry, topic, region, country, gender, and follower reach, in addition to existing criteria.",
+    "impact": "Marketing teams can more precisely target creators that match specific audience and brand attributes.",
+    "overlap": [
+      "Filtering",
+      "Creator Search",
+      "Audience Segmentation"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.vwd.ai/pulse/discovery-launch",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 143,
+    "tool": "VwD",
+    "category": "Media Intelligence",
+    "date": "2026-10-01",
+    "title": "Creator Discovery supports search across 2.5M+ creators",
+    "summary": "The Discovery workflow enables searching a database of over 2.5 million creators, expanding the pool of potential partners.",
+    "impact": "Provides a broader talent pool for media planners, increasing chances of finding suitable creators.",
+    "overlap": [
+      "Database Size",
+      "Creator Search"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.vwd.ai/pulse/discovery-launch",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 144,
+    "tool": "VwD",
+    "category": "Media Intelligence",
+    "date": "2026-10-01",
+    "title": "First five Discovery searches are free",
+    "summary": "VwD includes five Discovery searches at no cost, with unlimited searches available via a qualifying token purchase.",
+    "impact": "Allows teams to trial the new sourcing tool without immediate investment.",
+    "overlap": [
+      "Free Trial",
+      "Search Quota"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://www.vwd.ai/pulse/discovery-launch",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
   }
 ];
 
-const TRENDING_REFRESHED_AT = "2026-11-22";
+const TRENDING_REFRESHED_AT = "2026-11-29"; // updated by scripts/scan.mjs
 const TRENDING = [
+  {
+    "name": "ChatGPT merges Chat and Work modes",
+    "category": "AI",
+    "date": "2026-11-26",
+    "summary": "OpenAI announced that heavy ChatGPT users will encounter usage limits sooner as the service consolidates its separate Chat and Work experiences into a single merged interface.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 1
+  },
+  {
+    "name": "GPT-6 protein‑design capability",
+    "category": "AI",
+    "date": "2026-11-24",
+    "summary": "OpenAI announced that its GPT‑6 models can perform intrinsic protein‑design tasks, enabling researchers to generate novel protein sequences directly from the model.",
+    "source": "https://openai.com/news/",
+    "sourceType": "OpenAI News",
+    "reliability": "Reliable",
+    "rank": 2
+  },
+  {
+    "name": "Astra planetary‑search tool",
+    "category": "AI",
+    "date": "2026-11-24",
+    "summary": "OpenAI released a new capability called Astra that lets users search for and identify distant exoplanets using AI‑driven analysis of astronomical data.",
+    "source": "https://openai.com/news/",
+    "sourceType": "OpenAI News",
+    "reliability": "Reliable",
+    "rank": 3
+  },
+  {
+    "name": "Muse AI assistant in Instagram DMs",
+    "category": "Social",
+    "date": "2026-11-24",
+    "summary": "Meta launched its Muse AI assistant directly inside Instagram direct messages, allowing users to interact with the assistant without leaving the app.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 4
+  },
+  {
+    "name": "Pinterest parental AI‑content limits for teens",
+    "category": "Social",
+    "date": "2026-11-24",
+    "summary": "Pinterest introduced a new setting that lets parents restrict AI‑generated content shown to teenage users on the platform.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 5
+  },
+  {
+    "name": "Direct messaging app",
+    "category": "Social",
+    "date": "2026-11-23",
+    "summary": "Meta launched Direct, a new Instagram‑branded messaging app that enables one‑on‑one and group chats for friends and family.",
+    "source": "https://about.fb.com/news/",
+    "sourceType": "Meta Newsroom",
+    "reliability": "Reliable",
+    "rank": 6
+  },
   {
     "name": "Signal screenshot restriction",
     "category": "Social",
@@ -2489,7 +2718,17 @@ const TRENDING = [
     "source": "https://techcrunch.com/category/artificial-intelligence/",
     "sourceType": "TechCrunch AI",
     "reliability": "Reliable",
-    "rank": 1
+    "rank": 7
+  },
+  {
+    "name": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+    "category": "AI",
+    "date": "2026-11-20",
+    "summary": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra models are being rolled out and made available today within Microsoft Copilot, expanding the platform's large‑language‑model capabilities.",
+    "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
+    "sourceType": "Microsoft Copilot Blog",
+    "reliability": "Reliable",
+    "rank": 8
   },
   {
     "name": "MedChemBench",
@@ -2499,17 +2738,7 @@ const TRENDING = [
     "source": "https://openai.com/news/",
     "sourceType": "OpenAI News",
     "reliability": "Reliable",
-    "rank": 2
-  },
-  {
-    "name": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
-    "category": "AI",
-    "date": "2026-11-20",
-    "summary": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra models are being rolled out today within Microsoft Copilot, extending its generative AI capabilities.",
-    "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
-    "sourceType": "Microsoft Copilot Blog",
-    "reliability": "Reliable",
-    "rank": 3
+    "rank": 9
   },
   {
     "name": "Meta Muse Charm device",
@@ -2519,7 +2748,7 @@ const TRENDING = [
     "source": "https://techcrunch.com/category/artificial-intelligence/",
     "sourceType": "TechCrunch AI",
     "reliability": "Reliable",
-    "rank": 4
+    "rank": 10
   },
   {
     "name": "Google Gemini Mac control feature",
@@ -2529,7 +2758,7 @@ const TRENDING = [
     "source": "https://techcrunch.com/category/artificial-intelligence/",
     "sourceType": "TechCrunch AI",
     "reliability": "Reliable",
-    "rank": 5
+    "rank": 11
   },
   {
     "name": "Superhuman Go assistant expansion",
@@ -2539,7 +2768,7 @@ const TRENDING = [
     "source": "https://techcrunch.com/category/artificial-intelligence/",
     "sourceType": "TechCrunch AI",
     "reliability": "Reliable",
-    "rank": 6
+    "rank": 12
   },
   {
     "name": "Le Figaro journalism integration in ChatGPT",
@@ -2549,7 +2778,7 @@ const TRENDING = [
     "source": "https://openai.com/news/",
     "sourceType": "OpenAI News",
     "reliability": "Reliable",
-    "rank": 7
+    "rank": 13
   },
   {
     "name": "Work IQ memory and context updates",
@@ -2559,94 +2788,287 @@ const TRENDING = [
     "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
     "sourceType": "Microsoft Copilot Blog",
     "reliability": "Reliable",
-    "rank": 8
-  },
-  {
-    "name": "ChatGPT for Healthcare",
-    "category": "AI",
-    "date": "2026-11-16",
-    "summary": "OpenAI announced the launch of ChatGPT for Healthcare, a specialized version of ChatGPT designed to support healthcare professionals and teams.",
-    "source": "https://openai.com/news/",
-    "sourceType": "OpenAI News",
-    "reliability": "Reliable",
-    "rank": 9
-  },
-  {
-    "name": "OpenAI image classifier and CSAM warnings",
-    "category": "AI",
-    "date": "2026-11-16",
-    "summary": "OpenAI launched a new image classification model to detect child sexual abuse material and added safety warnings in ChatGPT to alert users when potentially illegal content is generated.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 10
-  },
-  {
-    "name": "Google Maps real-time trip itineraries",
-    "category": "AI",
-    "date": "2026-11-16",
-    "summary": "Google Maps introduced a feature that automatically builds detailed trip itineraries, providing real‑time details such as opening hours, traffic, and other information for each stop.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 11
-  },
-  {
-    "name": "ChatGPT Wallet",
-    "category": "AI",
-    "date": "2026-11-13",
-    "summary": "OpenAI announced the ChatGPT Wallet, a new feature that enables AI agents to shop and complete checkout transactions on behalf of users.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 12
-  },
-  {
-    "name": "Copilot Studio agent user accounts",
-    "category": "AI",
-    "date": "2026-11-12",
-    "summary": "Microsoft announced that Copilot Studio agents can now be assigned dedicated Microsoft 365 user accounts, allowing agents to act more autonomously and be governed through standard account controls.",
-    "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
-    "sourceType": "Microsoft Copilot Blog",
-    "reliability": "Reliable",
-    "rank": 13
-  },
-  {
-    "name": "Global Expansion of AI Age-Estimation for Teen Account Protections",
-    "category": "Social",
-    "date": "2026-11-09",
-    "summary": "Meta is rolling out its AI age‑estimation technology globally to place millions more teens under Instagram's Teen Account protection program.",
-    "source": "https://about.fb.com/news/",
-    "sourceType": "Meta Newsroom",
-    "reliability": "Reliable",
     "rank": 14
   },
   {
-    "name": "ChatGPT Enterprise in AWS Marketplace",
-    "category": "Productivity",
-    "date": "2026-11-09",
-    "summary": "OpenAI made its ChatGPT Enterprise plan available for purchase through the AWS Marketplace, allowing enterprises to provision the service via AWS, announced on Nov 9, 2026.",
-    "source": "https://openai.com/news/",
-    "sourceType": "OpenAI News",
+    "name": "Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric",
+    "category": "AI",
+    "date": "2026-11-17",
+    "summary": "Salesforce announced a partnership with Informatica to bring its Trusted Enterprise Data into Microsoft Copilot, Microsoft Foundry, and Microsoft Fabric, enabling accelerated AI and analytics for customers.",
+    "source": "https://www.salesforce.com/news/",
+    "sourceType": "Salesforce News",
     "reliability": "Reliable",
     "rank": 15
   }
 ];
 
-const ISSUES_REFRESHED_AT = "2026-11-22";
-const ISSUES = [];
+const ISSUES_REFRESHED_AT = "2026-11-29"; // manually curated — see README
+const ISSUES = [
+  {
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-11-29",
+    "title": "Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work",
+    "summary": "OpenAI warned that users who heavily use ChatGPT could encounter usage limits more quickly due to the integration of its Chat and Work features, effectively throttling heavy users.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "monitored": true,
+    "rank": 1
+  },
+  {
+    "tool": "Character.AI",
+    "category": "AI",
+    "date": "2026-11-25",
+    "title": "Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+    "summary": "State attorneys general filed challenges against Character.AI’s proposal to auction users’ private chat data, citing privacy violations and prompting regulatory scrutiny.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "monitored": false,
+    "rank": 2
+  }
+];
 
 const SCAN_META = {
-  "lastRun": "2026-11-22T05:26:16.707Z",
+  "lastRun": "2026-11-29T05:58:29.180Z",
   "runType": "Automatic (weekly)"
-}; // written by scripts/scan.mjs — untouched here
+};
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
   "lastRun": "2026-11-28T19:54:27.302Z"
-};
+}; // written by scripts/inbox.mjs
 
 const NOTIFICATIONS = [
+  {
+    "id": "upd-136",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "Meltwater: Instagram engagement metrics added to Klear",
+    "target": {
+      "page": "updates",
+      "id": 136
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-137",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "Semrush: Keyword API v4 launched",
+    "target": {
+      "page": "updates",
+      "id": 137
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-138",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "Siftsy: Broader email customization capabilities",
+    "target": {
+      "page": "updates",
+      "id": 138
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-139",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "Siftsy: Improved document‑deletion responsiveness for high‑task documents",
+    "target": {
+      "page": "updates",
+      "id": 139
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-140",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "Siftsy: Signing experience UI enhancements for multi‑screen usability",
+    "target": {
+      "page": "updates",
+      "id": 140
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-141",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "ChatGPT: GPT‑6.2 rolls out in the Chat tab for Plus, Pro, Business and Enterprise tiers",
+    "target": {
+      "page": "updates",
+      "id": 141
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-142",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "VwD: New filter dimensions added to Creator Discovery",
+    "target": {
+      "page": "updates",
+      "id": 142
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-143",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "VwD: Creator Discovery supports search across 2.5M+ creators",
+    "target": {
+      "page": "updates",
+      "id": 143
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-144",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "update",
+    "text": "VwD: First five Discovery searches are free",
+    "target": {
+      "page": "updates",
+      "id": 144
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-GPT-6 protein‑design capability-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "GPT-6 protein‑design capability",
+    "target": {
+      "page": "trending",
+      "name": "GPT-6 protein‑design capability"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-Astra planetary‑search tool-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "Astra planetary‑search tool",
+    "target": {
+      "page": "trending",
+      "name": "Astra planetary‑search tool"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-Direct messaging app-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "Direct messaging app",
+    "target": {
+      "page": "trending",
+      "name": "Direct messaging app"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric",
+    "target": {
+      "page": "trending",
+      "name": "Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
+    "target": {
+      "page": "trending",
+      "name": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-ChatGPT merges Chat and Work modes-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "ChatGPT merges Chat and Work modes",
+    "target": {
+      "page": "trending",
+      "name": "ChatGPT merges Chat and Work modes"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-Muse AI assistant in Instagram DMs-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "Muse AI assistant in Instagram DMs",
+    "target": {
+      "page": "trending",
+      "name": "Muse AI assistant in Instagram DMs"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-Pinterest parental AI‑content limits for teens-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "trending",
+    "text": "Pinterest parental AI‑content limits for teens",
+    "target": {
+      "page": "trending",
+      "name": "Pinterest parental AI‑content limits for teens"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "issue-ChatGPT-Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "issue",
+    "text": "ChatGPT: Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work",
+    "target": {
+      "page": "issues",
+      "key": "ChatGPT|Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "issue-Character.AI-Character.AI’s plan to auction off users’ private chats challenged by state AGs-2026-11-29T05:53:52.162Z",
+    "date": "2026-11-29T05:53:52.162Z",
+    "type": "issue",
+    "text": "Character.AI: Character.AI’s plan to auction off users’ private chats challenged by state AGs",
+    "target": {
+      "page": "issues",
+      "key": "Character.AI|Character.AI’s plan to auction off users’ private chats challenged by state AGs"
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
   {
     "id": "upd-127",
     "date": "2026-11-22T05:21:54.141Z",
@@ -3018,233 +3440,5 @@ const NOTIFICATIONS = [
     },
     "source": "scan",
     "runType": "Manual"
-  },
-  {
-    "id": "upd-126",
-    "date": "2026-11-17T16:30:06.571Z",
-    "type": "update",
-    "text": "VwD: Free introductory tier: first five Discovery searches included at no cost",
-    "target": {
-      "page": "updates",
-      "id": 126
-    },
-    "source": "scan",
-    "runType": "Manual"
-  },
-  {
-    "id": "trend-ChatGPT for Healthcare-2026-11-17T16:30:06.571Z",
-    "date": "2026-11-17T16:30:06.571Z",
-    "type": "trending",
-    "text": "ChatGPT for Healthcare",
-    "target": {
-      "page": "trending",
-      "name": "ChatGPT for Healthcare"
-    },
-    "source": "scan",
-    "runType": "Manual"
-  },
-  {
-    "id": "trend-OpenAI image classifier and CSAM warnings-2026-11-17T16:30:06.571Z",
-    "date": "2026-11-17T16:30:06.571Z",
-    "type": "trending",
-    "text": "OpenAI image classifier and CSAM warnings",
-    "target": {
-      "page": "trending",
-      "name": "OpenAI image classifier and CSAM warnings"
-    },
-    "source": "scan",
-    "runType": "Manual"
-  },
-  {
-    "id": "trend-Google Maps real-time trip itineraries-2026-11-17T16:30:06.571Z",
-    "date": "2026-11-17T16:30:06.571Z",
-    "type": "trending",
-    "text": "Google Maps real-time trip itineraries",
-    "target": {
-      "page": "trending",
-      "name": "Google Maps real-time trip itineraries"
-    },
-    "source": "scan",
-    "runType": "Manual"
-  },
-  {
-    "id": "upd-96",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Statista: Market Insights REST API released",
-    "target": {
-      "page": "updates",
-      "id": 96
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-97",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Statista: Consumer Insights REST API released",
-    "target": {
-      "page": "updates",
-      "id": 97
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-98",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Add Meta Muse as a GenAI Lens source",
-    "target": {
-      "page": "updates",
-      "id": 98
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-99",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Reputation Intelligence AI‑powered add‑on",
-    "target": {
-      "page": "updates",
-      "id": 99
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-100",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Mira Studio for multi‑step workflow automation",
-    "target": {
-      "page": "updates",
-      "id": 100
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-101",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Accuracy scoring for AI brand answers",
-    "target": {
-      "page": "updates",
-      "id": 101
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-102",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Personas for AI answer comparison",
-    "target": {
-      "page": "updates",
-      "id": 102
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-103",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Source attribution details for AI answers",
-    "target": {
-      "page": "updates",
-      "id": 103
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-104",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Trackable AI Recommendations with impact badge",
-    "target": {
-      "page": "updates",
-      "id": 104
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-105",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: Account‑wide Meltwater MCP access control",
-    "target": {
-      "page": "updates",
-      "id": 105
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-106",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Meltwater: New Instagram engagement metrics in Klear",
-    "target": {
-      "page": "updates",
-      "id": 106
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-107",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Semrush: Semrush launches official app in ChatGPT",
-    "target": {
-      "page": "updates",
-      "id": 107
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-108",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Mintel: 2027 Global Predictions report launched",
-    "target": {
-      "page": "updates",
-      "id": 108
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-109",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Siftsy: Profile attribute visibility controls added",
-    "target": {
-      "page": "updates",
-      "id": 109
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-110",
-    "date": "2026-11-15T05:03:56.567Z",
-    "type": "update",
-    "text": "Siftsy: Open Roles feature released",
-    "target": {
-      "page": "updates",
-      "id": 110
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
   }
 ]; // written by scripts/scan.mjs and scripts/inbox.mjs — do not edit by hand
