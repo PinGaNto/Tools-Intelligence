@@ -2970,7 +2970,7 @@ const UPDATES = [
   }
 ];
 
-const TRENDING_REFRESHED_AT = "2026-12-06"; // updated by scripts/scan.mjs
+const TRENDING_REFRESHED_AT = "2026-12-06";
 const TRENDING = [
   {
     "name": "Claude Fable 5.2 and Claude Mythos 5.2",
@@ -3124,7 +3124,7 @@ const TRENDING = [
   }
 ];
 
-const ISSUES_REFRESHED_AT = "2026-12-06"; // manually curated — see README
+const ISSUES_REFRESHED_AT = "2026-12-06";
 const ISSUES = [
   {
     "tool": "OpenAI, Anthropic",
@@ -3167,12 +3167,12 @@ const ISSUES = [
 const SCAN_META = {
   "lastRun": "2026-12-06T06:09:27.455Z",
   "runType": "Automatic (weekly)"
-};
+}; // written by scripts/scan.mjs — untouched here
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
-  "lastRun": "2026-12-05T20:18:51.203Z"
-}; // written by scripts/inbox.mjs
+  "lastRun": "2026-12-06T07:11:57.184Z"
+};
 
 const NOTIFICATIONS = [
   {
