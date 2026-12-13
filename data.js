@@ -2967,11 +2967,892 @@ const UPDATES = [
     "source": "https://www.sprinklr.com/help/articles/264-release-27th-mar-26-onwards/sprinklr-service-264-release-notes/69ba9a271d80763efa4fb3c0",
     "sourceType": "Official source",
     "reliability": "Reliable"
+  },
+  {
+    "id": 162,
+    "tool": "GWI",
+    "category": "Audience",
+    "date": "2025-05-23",
+    "title": "Topic recommendations in GWI Spark",
+    "summary": "In GWI Spark, Free and Plus users now see clickable topic suggestions after each generated insight, letting them explore related trends without needing the full taxonomy.",
+    "impact": "Analysts can dive deeper into data faster, uncovering new angles and building richer audience insights with fewer clicks.",
+    "overlap": [
+      "Topic recommendations",
+      "Spark",
+      "Insight navigation"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://help.globalwebindex.com/en/articles/11203955-release-notes-may-2025",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 163,
+    "tool": "GWI",
+    "category": "Audience",
+    "date": "2025-05-23",
+    "title": "Improved screen responsiveness for smaller widths",
+    "summary": "GWI added support for smaller screen widths across all applications, making it easier to work side‑by‑side across tools and tabs without resizing frustrations.",
+    "impact": "Enables media and marketing analytics teams to multitask more efficiently when comparing data or building insights across multiple windows.",
+    "overlap": [
+      "Responsive UI",
+      "Multitasking",
+      "Screen width support"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://help.globalwebindex.com/en/articles/11203955-release-notes-may-2025",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 164,
+    "tool": "GWI",
+    "category": "Audience",
+    "date": "2025-05-23",
+    "title": "Seamless comparison of Core and add‑on data",
+    "summary": "All GWI Core add‑ons can now be directly compared with Core audiences, allowing instant audience comparison, combined audience building, and dashboards that mix Core and add‑on questions in a single view.",
+    "impact": "Reduces manual data stitching and speeds up audience analysis, giving teams a unified view of core and supplemental data.",
+    "overlap": [
+      "Add‑on comparison",
+      "Core integration",
+      "Dashboard mixing"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://help.globalwebindex.com/en/articles/11203955-release-notes-may-2025",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 165,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-04-23",
+    "title": "My Reports improved and now live",
+    "summary": "The My Reports feature was updated with improvements and made live on April 23, 2026, enhancing how users organize and access their saved reports.",
+    "impact": "Allows media and marketing analytics teams to more efficiently manage and retrieve their research reports within Statista.",
+    "overlap": [
+      "My Reports",
+      "Report Management",
+      "Personalization"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 166,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-07-01",
+    "title": "Favorites rebuilt and improved",
+    "summary": "The Favorites functionality was completely rebuilt and enhanced, released on July 1, 2026, offering a more flexible way to save and organize favorite statistics.",
+    "impact": "Enables analysts to quickly access preferred data points, streamlining research workflows.",
+    "overlap": [
+      "Favorites",
+      "Data Curation",
+      "Personalization"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 167,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-07-01",
+    "title": "Bookmark button temporarily unavailable",
+    "summary": "The bookmark button on statistic pages was marked as temporarily unavailable as of July 1, 2026.",
+    "impact": "Teams may need to use alternative methods to save statistics during the downtime.",
+    "overlap": [
+      "Bookmark",
+      "UI Change",
+      "Availability"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 168,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-07-01",
+    "title": "Collection Export redesign in progress",
+    "summary": "The Collection Export feature is being redesigned; the existing export option is replaced by a short survey while the new version is developed, announced July 1, 2026.",
+    "impact": "Future export capabilities could better align with analysts' workflow, but current export is unavailable.",
+    "overlap": [
+      "Collection Export",
+      "Export",
+      "Feature Redesign"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 169,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-07-01",
+    "title": "Search History discontinued",
+    "summary": "The Search History feature was discontinued on July 1, 2026.",
+    "impact": "Users lose the ability to view past searches, affecting repeat research efficiency.",
+    "overlap": [
+      "Search History",
+      "Feature Removal"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 170,
+    "tool": "Statista",
+    "category": "Market Intelligence",
+    "date": "2026-07-01",
+    "title": "Watch List discontinued",
+    "summary": "The Watch List feature was discontinued on July 1, 2026.",
+    "impact": "Analysts can no longer track updates on selected topics via a watch list, requiring alternative monitoring methods.",
+    "overlap": [
+      "Watch List",
+      "Feature Removal"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://statista.com/getting-started/personalization",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 171,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2024-01-03",
+    "title": "Improved Combined Search Management",
+    "summary": "Improvements were made to combined search management, adding the ability to expand combined searches.",
+    "impact": "Enables analysts to view and manipulate larger sets of combined queries, improving flexibility in data exploration.",
+    "overlap": [
+      "search management",
+      "combined search",
+      "UI enhancement"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 172,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2023-12-05",
+    "title": "Omnichannel Analytics Availability",
+    "summary": "Omnichannel analytics were introduced, allowing users to analyze data across multiple channels within Meltwater.",
+    "impact": "Provides a unified view of performance across platforms, helping teams assess cross‑channel campaign effectiveness.",
+    "overlap": [
+      "analytics",
+      "omnichannel",
+      "cross‑channel"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 173,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2023-10-31",
+    "title": "Enhanced Owned Social API with New Sources and Metrics",
+    "summary": "The Owned Social API was upgraded to include additional data sources and new metrics.",
+    "impact": "Expands the depth of owned‑social data that can be programmatically accessed, supporting richer reporting and automation.",
+    "overlap": [
+      "API",
+      "owned social",
+      "metrics",
+      "data sources"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 174,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2023-10-26",
+    "title": "Sampling Feature on Export API",
+    "summary": "Sampling capability was added to the Export API, enabling users to retrieve representative subsets of their data.",
+    "impact": "Reduces data transfer volume and speeds up exploratory analysis for large datasets.",
+    "overlap": [
+      "export API",
+      "sampling",
+      "data subset"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 175,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2023-07-28",
+    "title": "New Sources Kakaotalk and LineVoom Added to Meltwater API",
+    "summary": "Kakaotalk and LineVoom were added as sources for exports, analytics, and streaming via the Meltwater API.",
+    "impact": "Allows teams to monitor and analyze conversations on additional Asian messaging platforms, broadening coverage.",
+    "overlap": [
+      "API",
+      "new sources",
+      "Kakaotalk",
+      "LineVoom"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 176,
+    "tool": "Meltwater",
+    "category": "Social Listening",
+    "date": "2020-09-07",
+    "title": "Launch of Meltwater API Version 3",
+    "summary": "Meltwater released API version 3, consolidating the Export API and Analytics API into a single consistent API.",
+    "impact": "Simplifies integration development by providing a unified endpoint for data export and analytics, reducing maintenance overhead.",
+    "overlap": [
+      "API v3",
+      "consolidation",
+      "export",
+      "analytics"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://developer.meltwater.com/help/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 177,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-31",
+    "title": "3‑step onboarding wizard",
+    "summary": "Introduces a guided three‑step wizard that collects a creator’s name, niche categories, and platform selections during sign‑up.",
+    "impact": "Speeds up new creator enrollment and ensures consistent profile data for analytics.",
+    "overlap": [
+      "Onboarding",
+      "Data collection"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 178,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-31",
+    "title": "Admin back office dashboard",
+    "summary": "Adds an administrative interface where staff can manage users, monitor credit balances, and view scrape run histories.",
+    "impact": "Provides central control for managing creator accounts and data extraction activities.",
+    "overlap": [
+      "Admin",
+      "User management"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 179,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-31",
+    "title": "Admin actions: grant credits, set plans, delete users",
+    "summary": "Enables admins to directly allocate credits, assign subscription plans, and remove user accounts from the system.",
+    "impact": "Facilitates flexible resource allocation and account lifecycle management.",
+    "overlap": [
+      "Admin",
+      "Account control"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 180,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-30",
+    "title": "App‑level credit system with monthly reset and ledger",
+    "summary": "Implements a credit accounting system that tracks usage, resets credits each month, and maintains a transaction ledger.",
+    "impact": "Gives marketing teams visibility into resource consumption and budgeting.",
+    "overlap": [
+      "Credits",
+      "Billing"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 181,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-30",
+    "title": "YouTube Shorts added to pipeline",
+    "summary": "Extends the video ingestion pipeline to include YouTube Shorts, supporting three platforms and roughly 40 niche categories.",
+    "impact": "Expands data coverage to short‑form video, enriching audience insights.",
+    "overlap": [
+      "Video ingestion",
+      "YouTube Shorts"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 182,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-30",
+    "title": "DB‑backed infinite scroll in Discover",
+    "summary": "Replaces static pagination with a database‑driven infinite scrolling experience in the Discover view.",
+    "impact": "Enables smoother exploration of large video libraries for analysts.",
+    "overlap": [
+      "UI/UX",
+      "Discover"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 183,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-29",
+    "title": "ScrapeCreators pipeline live with dedupe + scoring",
+    "summary": "Launches a live scraping pipeline that removes duplicate entries and assigns a relevance score to each creator.",
+    "impact": "Delivers cleaner, ranked creator datasets for campaign targeting.",
+    "overlap": [
+      "Scraping",
+      "Deduplication",
+      "Scoring"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 184,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-29",
+    "title": "Analyze by URL with real benchmarks",
+    "summary": "Provides a tool to input a video URL and receive performance benchmarks based on real data.",
+    "impact": "Allows marketers to quickly assess a video's competitive standing.",
+    "overlap": [
+      "Benchmarking",
+      "URL analysis"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 185,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-29",
+    "title": "Landing sections render real covered videos",
+    "summary": "Updates landing page sections to display actual videos that have been covered in the platform’s database.",
+    "impact": "Shows authentic content examples, improving stakeholder confidence.",
+    "overlap": [
+      "Landing page",
+      "Content rendering"
+    ],
+    "confidence": "High",
+    "priority": "Low",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 186,
+    "tool": "CreatorIQ",
+    "category": "Creator",
+    "date": "2026-07-29",
+    "title": "Template‑based idea generator",
+    "summary": "Introduces a generator that creates content ideas using predefined templates.",
+    "impact": "Accelerates brainstorming for creators and campaign planners.",
+    "overlap": [
+      "Idea generation",
+      "Templates"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://creatoriq-sigma.vercel.app/changelog",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 187,
+    "tool": "ListenFirst",
+    "category": "Social Intelligence",
+    "date": "2023-11-28",
+    "title": "ListenFirst launches new app for Hootsuite App Marketplace",
+    "summary": "ListenFirst announced the release of a new application on the Hootsuite App Marketplace, bringing its advanced content discovery and performance analysis capabilities directly into the Hootsuite platform for social media managers.",
+    "impact": "Enables teams to access ListenFirst’s analytics within Hootsuite, streamlining workflow and improving content planning and measurement across channels.",
+    "overlap": [
+      "Hootsuite integration",
+      "Content discovery",
+      "Performance analytics"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.listenfirstmedia.com/category/news-events/press-releases",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 188,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-17",
+    "title": "Semrush launches API v3 and v4 for competitor, SEO, traffic, and local marketing data integration",
+    "summary": "Semrush introduced API versions 3 and 4, allowing developers to pull competitor insights, SEO metrics, traffic statistics, and local marketing data into custom applications and dashboards.",
+    "impact": "Marketing teams can build bespoke analytics tools that combine multiple data streams, enabling deeper competitive and performance insights.",
+    "overlap": [
+      "API",
+      "Data Integration",
+      "Competitive Intelligence"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 189,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-15",
+    "title": "Review Management API enables automated review reply generation",
+    "summary": "A new Review Management API lets developers programmatically retrieve and post replies to customer reviews across supported platforms.",
+    "impact": "Brands can automate reputation management at scale, ensuring timely and consistent engagement with reviewers.",
+    "overlap": [
+      "Review Management",
+      "API",
+      "Automation"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 190,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-15",
+    "title": "Google Business Profile Tool API provides programmatic access to GBP data",
+    "summary": "Semrush added a Google Business Profile (GBP) Tool API that gives developers direct access to GBP listings, insights, and performance metrics.",
+    "impact": "Local marketers can integrate GBP performance data into their reporting pipelines, improving visibility into local search effectiveness.",
+    "overlap": [
+      "Google Business Profile",
+      "API",
+      "Local SEO"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 191,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-15",
+    "title": "Semrush MCP server allows direct integration of AI tools",
+    "summary": "A new Semrush MCP (Machine‑Created Prompt) server enables external AI applications to connect directly to Semrush data and services for real‑time assistance.",
+    "impact": "AI‑driven marketing platforms can query Semrush data on‑the‑fly, delivering instant insights within chatbots or content generators.",
+    "overlap": [
+      "MCP",
+      "AI Integration",
+      "Server"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 192,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-15",
+    "title": "Updated documentation formats for AI assistants",
+    "summary": "Semrush refreshed its API documentation to include AI‑assistant friendly formats, making it easier for generative AI tools to parse and use the endpoints.",
+    "impact": "Developers building AI assistants can more quickly integrate Semrush capabilities, reducing time‑to‑market for AI‑enhanced analytics solutions.",
+    "overlap": [
+      "Documentation",
+      "AI Assistants",
+      "API"
+    ],
+    "confidence": "Medium",
+    "priority": "Medium",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 193,
+    "tool": "Semrush",
+    "category": "SEO / Search",
+    "date": "2026-10-15",
+    "title": "Trends API added to Semrush API suite for market trend data",
+    "summary": "Semrush introduced a Trends API that delivers up‑to‑date market and search trend information for use in custom analytics workflows.",
+    "impact": "Marketers can programmatically pull trend signals to inform content strategy and forecasting without manual research.",
+    "overlap": [
+      "Trends API",
+      "Market Insights",
+      "API"
+    ],
+    "confidence": "Medium",
+    "priority": "Medium",
+    "source": "https://spyingbee.com/updates/semrush/2026-10",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 194,
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-12-11",
+    "title": "GPT‑6.3 Astra rolls out in ChatGPT",
+    "summary": "OpenAI began rolling out GPT‑6.3 Astra to eligible Plus, Pro, Business, Enterprise, and Edu accounts, adding improvements to coding, visual‑design generation, and analytical comparisons, and allowing users to select the model via the model picker in ChatGPT Work and Codex.",
+    "impact": "The upgraded model can produce higher‑quality code snippets, design mock‑ups, and data‑analysis insights, giving marketers faster content creation and deeper analytical support.",
+    "overlap": [
+      "Model Update",
+      "Coding",
+      "Visual Design",
+      "Analysis"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 195,
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-12-11",
+    "title": "Video Understanding with GPT‑6.3 Astra",
+    "summary": "GPT‑6.3 Astra now supports analysis of uploaded video files, letting users ask questions about visual and audio content, include timestamps, and compare changes in screen recordings, available in ChatGPT Work and Codex for Plus, Pro, Business, and Enterprise plans.",
+    "impact": "Marketers can automatically extract insights from video assets—such as ad footage or webinars—speeding up content repurposing and performance analysis.",
+    "overlap": [
+      "Video Understanding",
+      "Audio‑Video Analysis"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 196,
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-12-11",
+    "title": "Audio Understanding with GPT‑6.3 Astra",
+    "summary": "GPT‑6.3 Astra adds audio‑file analysis capabilities, enabling users to upload recordings and ask detailed questions about background noise, overlapping speech, or specific timestamps, accessible in ChatGPT Work and Codex for Plus, Pro, Business, and Enterprise tiers.",
+    "impact": "Audio insights can be used to evaluate podcast quality, call recordings, or ad audio, helping media teams assess and improve audio content effectiveness.",
+    "overlap": [
+      "Audio Understanding",
+      "Speech Analysis"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 197,
+    "tool": "ChatGPT",
+    "category": "AI",
+    "date": "2026-12-10",
+    "title": "Shop ChatGPT Images designs as custom merchandise",
+    "summary": "Users can now order physical products featuring images generated with ChatGPT Images via a built‑in shopping interface that integrates with partner Fourthwall for printing and shipping.",
+    "impact": "Brands can quickly turn AI‑generated visuals into tangible promotional items, streamlining merch production and expanding campaign reach.",
+    "overlap": [
+      "Image Commerce",
+      "Merchandising"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 198,
+    "tool": "VwD",
+    "category": "Media Intelligence",
+    "date": "2026-10-01",
+    "title": "Creator Discovery expands searchable creator pool to over 2.5 M creators",
+    "summary": "The new Creator Discovery feature lets users search across a database of more than 2.5 million creators directly within VwD.",
+    "impact": "Gives marketing teams a much larger pool of potential partners, improving the ability to find relevant creators for campaigns.",
+    "overlap": [
+      "Creator Search",
+      "Database Size",
+      "Discovery"
+    ],
+    "confidence": "High",
+    "priority": "High",
+    "source": "https://www.vwd.ai/pulse/discovery-launch",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 199,
+    "tool": "VwD",
+    "category": "Media Intelligence",
+    "date": "2026-10-01",
+    "title": "Creator Discovery includes five free searches before token purchase required",
+    "summary": "At launch, Creator Discovery provides the first five searches at no cost, after which unlimited searches are available with a qualifying token purchase.",
+    "impact": "Allows teams to trial the new sourcing workflow without immediate cost, encouraging adoption and early evaluation of the tool.",
+    "overlap": [
+      "Free Tier",
+      "Search Limits",
+      "Token Purchase"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.vwd.ai/pulse/discovery-launch",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 200,
+    "tool": "Sprinklr",
+    "category": "Social Management",
+    "date": "2026-01-07",
+    "title": "Unified Analytics – New Dimensions and Multi‑Select Custom Field Reporting",
+    "summary": "Unified Analytics adds two new report dimensions (Ad Creative Type and Is IG Collab Post) and enables viewing reports that include multi‑select custom fields, with clear descriptions for all dimensions and metrics.",
+    "impact": "Analysts can now segment performance by creative type and Instagram collaboration status, and leverage richer custom‑field data for deeper insights.",
+    "overlap": [
+      "Analytics",
+      "Reporting",
+      "Metrics"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.sprinklr.com/help/articles/261-release-7th-jan-26-onwards/sprinklr-marketing-261-release-notes/694929056e42ec42327a1539",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
+  },
+  {
+    "id": 201,
+    "tool": "Sprinklr",
+    "category": "Social Management",
+    "date": "2026-01-07",
+    "title": "Enhanced Ads Manager Copilot – Permission‑Aware Insights and UI Refresh",
+    "summary": "Ads Manager Copilot now respects user‑level permissions when surfacing custom‑field and naming‑convention anomalies, and its UI has been refreshed with cleaner banners, card‑based views, and reduced visual clutter.",
+    "impact": "Users see only the anomalies they are authorized to act on, improving data security and making anomaly detection faster and more actionable.",
+    "overlap": [
+      "Ads Manager",
+      "Copilot",
+      "UI",
+      "Permissions"
+    ],
+    "confidence": "High",
+    "priority": "Medium",
+    "source": "https://www.sprinklr.com/help/articles/261-release-7th-jan-26-onwards/sprinklr-marketing-261-release-notes/694929056e42ec42327a1539",
+    "sourceType": "Official source",
+    "reliability": "Reliable"
   }
 ];
 
-const TRENDING_REFRESHED_AT = "2026-12-06";
+const TRENDING_REFRESHED_AT = "2026-12-13"; // updated by scripts/scan.mjs
 const TRENDING = [
+  {
+    "name": "GPT‑6.3 Astra",
+    "category": "AI",
+    "date": "2026-12-11",
+    "summary": "OpenAI announced the launch of GPT‑6.3 Astra, the newest model in the GPT‑6 series, released on December 11, 2026.",
+    "source": "https://openai.com/news/",
+    "sourceType": "OpenAI News",
+    "reliability": "Reliable",
+    "rank": 1
+  },
+  {
+    "name": "On-Premises Knowledge Integration for Microsoft Copilot",
+    "category": "AI",
+    "date": "2026-12-11",
+    "summary": "Microsoft announced that Copilot can now securely access on‑premises data and systems without requiring migration, allowing enterprises to bring existing knowledge bases into the Copilot experience.",
+    "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
+    "sourceType": "Microsoft Copilot Blog",
+    "reliability": "Reliable",
+    "rank": 2
+  },
+  {
+    "name": "Instinct app launch",
+    "category": "AI",
+    "date": "2026-12-10",
+    "summary": "Instinct released its own standalone AI‑agent app ahead of the removal of its integration with WhatsApp.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 3
+  },
+  {
+    "name": "Gemini auto‑apply AI skills in Chrome",
+    "category": "AI",
+    "date": "2026-12-10",
+    "summary": "Google added a feature to Gemini in Chrome that can automatically apply saved AI skills to web pages.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 4
+  },
+  {
+    "name": "Instinct on Google Messages with RCS",
+    "category": "AI",
+    "date": "2026-12-10",
+    "summary": "Instinct’s AI agent was made available on Google Messages, supporting Rich Communication Services (RCS).",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 5
+  },
+  {
+    "name": "Sunflower AI email app",
+    "category": "Productivity",
+    "date": "2026-12-10",
+    "summary": "Startup Sunflower launched an AI‑powered email application designed to declutter inboxes and reduce stress.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 6
+  },
+  {
+    "name": "World Mechanics platform launch",
+    "category": "AI",
+    "date": "2026-12-09",
+    "summary": "World Mechanics debuted a platform that lets developers peer inside the AI models that power robotics systems, backed by $30 million of funding.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 7
+  },
+  {
+    "name": "Claude explore page feature",
+    "category": "AI",
+    "date": "2026-12-09",
+    "summary": "Anthropic added an “Explore” page to Claude, allowing users to browse AI‑generated artifacts created by colleagues.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 8
+  },
+  {
+    "name": "Google AI agent ‘minis’ launch",
+    "category": "AI",
+    "date": "2026-12-09",
+    "summary": "Google announced the rollout of a lightweight AI agent called “minis,” aimed at handling quick tasks across its ecosystem.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 9
+  },
+  {
+    "name": "Meta Muse integration into Messenger",
+    "category": "Social",
+    "date": "2026-12-09",
+    "summary": "Meta extended its Muse AI assistant to the Messenger app, enabling conversational AI features within chats.",
+    "source": "https://techcrunch.com/category/artificial-intelligence/",
+    "sourceType": "TechCrunch AI",
+    "reliability": "Reliable",
+    "rank": 10
+  },
+  {
+    "name": "Scam Alert on WhatsApp",
+    "category": "Social",
+    "date": "2026-12-08",
+    "summary": "WhatsApp introduced a Scam Alert feature that warns users when a message may be a scam, adding an extra layer of protection against fraudulent content.",
+    "source": "https://about.fb.com/news/",
+    "sourceType": "Meta Newsroom",
+    "reliability": "Reliable",
+    "rank": 11
+  },
+  {
+    "name": "Geminiforce",
+    "category": "Productivity",
+    "date": "2026-12-08",
+    "summary": "Google Cloud and Salesforce launched Geminiforce, a tool that lets sellers prepare, pitch, and follow up with customers without switching between applications.",
+    "source": "https://www.salesforce.com/news/",
+    "sourceType": "Salesforce News",
+    "reliability": "Reliable",
+    "rank": 12
+  },
+  {
+    "name": "Alto AI Agent",
+    "category": "AI",
+    "date": "2026-12-08",
+    "summary": "SmallBusinessLoans introduced Alto, an AI‑powered agent built on Salesforce technology designed to modernize marketplace experiences for small‑business sellers.",
+    "source": "https://www.salesforce.com/news/",
+    "sourceType": "Salesforce News",
+    "reliability": "Reliable",
+    "rank": 13
+  },
   {
     "name": "Claude Fable 5.2 and Claude Mythos 5.2",
     "category": "AI",
@@ -2980,7 +3861,7 @@ const TRENDING = [
     "source": "https://www.anthropic.com/news",
     "sourceType": "Anthropic News",
     "reliability": "Reliable",
-    "rank": 1
+    "rank": 14
   },
   {
     "name": "Messenger Kids integration into Messenger",
@@ -2990,144 +3871,15 @@ const TRENDING = [
     "source": "https://about.fb.com/news/",
     "sourceType": "Meta Newsroom",
     "reliability": "Reliable",
-    "rank": 2
-  },
-  {
-    "name": "Muse Charm",
-    "category": "AI",
-    "date": "2026-12-03",
-    "summary": "Meta released Muse Charm, a physical device designed to let users talk directly to the Muse AI assistant, and made it available for purchase through Muse and Meta Lab stores.",
-    "source": "https://about.fb.com/news/",
-    "sourceType": "Meta Newsroom",
-    "reliability": "Reliable",
-    "rank": 3
-  },
-  {
-    "name": "Instagram integration for Facebook Dating profiles",
-    "category": "Social",
-    "date": "2026-12-02",
-    "summary": "Meta announced that users can now link their Instagram accounts to their Facebook Dating profiles, allowing profile information and photos to be shared automatically.",
-    "source": "https://about.fb.com/news/",
-    "sourceType": "Meta Newsroom",
-    "reliability": "Reliable",
-    "rank": 4
-  },
-  {
-    "name": "ChatGPTforce",
-    "category": "AI",
-    "date": "2026-12-02",
-    "summary": "Salesforce and OpenAI introduced ChatGPTforce, bringing Salesforce’s AI‑powered CRM functionality directly into the ChatGPT interface.",
-    "source": "https://www.salesforce.com/news/",
-    "sourceType": "Salesforce News",
-    "reliability": "Reliable",
-    "rank": 5
-  },
-  {
-    "name": "Dots agent for ChatGPT Plus",
-    "category": "AI",
-    "date": "2026-12-02",
-    "summary": "OpenAI released the Dots agent, an AI assistant feature that is now available to ChatGPT Plus subscribers, providing interactive task‑oriented capabilities within the chat interface.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 6
-  },
-  {
-    "name": "Anthropic Claude on‑premises via AWS",
-    "category": "AI",
-    "date": "2026-12-02",
-    "summary": "AWS announced that Anthropic's Claude large language model will be offered for on‑premises deployment, enabling enterprises to run the model within their own data centers for tighter security and latency control.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 7
-  },
-  {
-    "name": "ChatGPT merges Chat and Work modes",
-    "category": "AI",
-    "date": "2026-11-26",
-    "summary": "OpenAI announced that heavy ChatGPT users will encounter usage limits sooner as the service consolidates its separate Chat and Work experiences into a single merged interface.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 8
-  },
-  {
-    "name": "GPT-6 protein‑design capability",
-    "category": "AI",
-    "date": "2026-11-24",
-    "summary": "OpenAI announced that its GPT‑6 models can perform intrinsic protein‑design tasks, enabling researchers to generate novel protein sequences directly from the model.",
-    "source": "https://openai.com/news/",
-    "sourceType": "OpenAI News",
-    "reliability": "Reliable",
-    "rank": 9
-  },
-  {
-    "name": "Astra planetary‑search tool",
-    "category": "AI",
-    "date": "2026-11-24",
-    "summary": "OpenAI released a new capability called Astra that lets users search for and identify distant exoplanets using AI‑driven analysis of astronomical data.",
-    "source": "https://openai.com/news/",
-    "sourceType": "OpenAI News",
-    "reliability": "Reliable",
-    "rank": 10
-  },
-  {
-    "name": "Muse AI assistant in Instagram DMs",
-    "category": "Social",
-    "date": "2026-11-24",
-    "summary": "Meta launched its Muse AI assistant directly inside Instagram direct messages, allowing users to interact with the assistant without leaving the app.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 11
-  },
-  {
-    "name": "Pinterest parental AI‑content limits for teens",
-    "category": "Social",
-    "date": "2026-11-24",
-    "summary": "Pinterest introduced a new setting that lets parents restrict AI‑generated content shown to teenage users on the platform.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 12
-  },
-  {
-    "name": "Direct messaging app",
-    "category": "Social",
-    "date": "2026-11-23",
-    "summary": "Meta launched Direct, a new Instagram‑branded messaging app that enables one‑on‑one and group chats for friends and family.",
-    "source": "https://about.fb.com/news/",
-    "sourceType": "Meta Newsroom",
-    "reliability": "Reliable",
-    "rank": 13
-  },
-  {
-    "name": "Signal screenshot restriction",
-    "category": "Social",
-    "date": "2026-11-22",
-    "summary": "Signal rolled out an update that blocks mobile screenshots to protect users from AI‑driven surveillance threats.",
-    "source": "https://techcrunch.com/category/artificial-intelligence/",
-    "sourceType": "TechCrunch AI",
-    "reliability": "Reliable",
-    "rank": 14
-  },
-  {
-    "name": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
-    "category": "AI",
-    "date": "2026-11-20",
-    "summary": "OpenAI's GPT-6.2 Sol and GPT-6.2 Astra models are being rolled out and made available today within Microsoft Copilot, expanding the platform's large‑language‑model capabilities.",
-    "source": "https://techcommunity.microsoft.com/category/microsoft-copilot",
-    "sourceType": "Microsoft Copilot Blog",
-    "reliability": "Reliable",
     "rank": 15
   }
 ];
 
-const ISSUES_REFRESHED_AT = "2026-12-06";
+const ISSUES_REFRESHED_AT = "2026-12-13"; // manually curated — see README
 const ISSUES = [
   {
     "tool": "OpenAI, Anthropic",
+    "monitored": false,
     "category": "AI",
     "date": "2026-12-06",
     "title": "New cryptography vulnerabilities discovered in OpenAI and Anthropic models",
@@ -3135,7 +3887,6 @@ const ISSUES = [
     "source": "https://techcrunch.com/category/artificial-intelligence/",
     "sourceType": "TechCrunch AI",
     "reliability": "Reliable",
-    "monitored": false,
     "rank": 1
   },
   {
@@ -3165,540 +3916,612 @@ const ISSUES = [
 ];
 
 const SCAN_META = {
-  "lastRun": "2026-12-06T06:09:27.455Z",
+  "lastRun": "2026-12-13T12:03:14.151Z",
   "runType": "Automatic (weekly)"
-}; // written by scripts/scan.mjs — untouched here
+};
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
   "lastRun": "2026-12-13T04:16:52.562Z"
-};
+}; // written by scripts/inbox.mjs
 
 const NOTIFICATIONS = [
   {
-    "id": "upd-145",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-162",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Meltwater: French-language community homepage and one‑click post translation",
+    "text": "GWI: Topic recommendations in GWI Spark",
     "target": {
       "page": "updates",
-      "id": 145
+      "id": 162
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-146",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-163",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Semrush: MCP prompt library expansion",
+    "text": "GWI: Improved screen responsiveness for smaller widths",
     "target": {
       "page": "updates",
-      "id": 146
+      "id": 163
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-147",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-164",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Semrush: Claude integration for automated SEO audits via MCP",
+    "text": "GWI: Seamless comparison of Core and add‑on data",
     "target": {
       "page": "updates",
-      "id": 147
+      "id": 164
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-148",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-165",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Semrush: MCP server enabling AI agents (ChatGPT, Claude, Microsoft Copilot) to query Semrush APIs",
+    "text": "Statista: My Reports improved and now live",
     "target": {
       "page": "updates",
-      "id": 148
+      "id": 165
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-149",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-166",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Mintel: Mintel Futures global launch",
+    "text": "Statista: Favorites rebuilt and improved",
     "target": {
       "page": "updates",
-      "id": 149
+      "id": 166
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-150",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-167",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Julius: GPU-based DNN‑HMM computation",
+    "text": "Statista: Bookmark button temporarily unavailable",
     "target": {
       "page": "updates",
-      "id": 150
+      "id": 167
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-151",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-168",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Julius: New 1‑pass grammar recognition",
+    "text": "Statista: Collection Export redesign in progress",
     "target": {
       "page": "updates",
-      "id": 151
+      "id": 168
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-152",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-169",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Siftsy: Scoring Center",
+    "text": "Statista: Search History discontinued",
     "target": {
       "page": "updates",
-      "id": 152
+      "id": 169
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-153",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-170",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "ChatGPT: Composer predictions out of beta for ChatGPT Pro",
+    "text": "Statista: Watch List discontinued",
     "target": {
       "page": "updates",
-      "id": 153
+      "id": 170
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-154",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-171",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "ChatGPT: Tax Checkup feature launches in ChatGPT",
+    "text": "Meltwater: Improved Combined Search Management",
     "target": {
       "page": "updates",
-      "id": 154
+      "id": 171
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-155",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-172",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "ChatGPT: In‑chat plugin editing capability added",
+    "text": "Meltwater: Omnichannel Analytics Availability",
     "target": {
       "page": "updates",
-      "id": 155
+      "id": 172
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-156",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-173",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "ChatGPT: Dots expanded to Plus (supported regions) and Pro (EEA, UK, Switzerland) with Activity view",
+    "text": "Meltwater: Enhanced Owned Social API with New Sources and Metrics",
     "target": {
       "page": "updates",
-      "id": 156
+      "id": 173
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-157",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-174",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "ChatGPT: 1Password sign‑in support for ChatGPT Work and Dots",
+    "text": "Meltwater: Sampling Feature on Export API",
     "target": {
       "page": "updates",
-      "id": 157
+      "id": 174
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-158",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-175",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "VwD: Search across 2.5M+ creators in VwD",
+    "text": "Meltwater: New Sources Kakaotalk and LineVoom Added to Meltwater API",
     "target": {
       "page": "updates",
-      "id": 158
+      "id": 175
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-159",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-176",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "VwD: Free initial five Discovery searches included",
+    "text": "Meltwater: Launch of Meltwater API Version 3",
     "target": {
       "page": "updates",
-      "id": 159
+      "id": 176
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-160",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-177",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Sprinklr: Accessibility enhancements for keyboard and screen‑reader users",
+    "text": "CreatorIQ: 3‑step onboarding wizard",
     "target": {
       "page": "updates",
-      "id": 160
+      "id": 177
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "upd-161",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-178",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "update",
-    "text": "Sprinklr: Keyword List Redirection added to moderation page",
+    "text": "CreatorIQ: Admin back office dashboard",
     "target": {
       "page": "updates",
-      "id": 161
+      "id": 178
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Muse Charm-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "upd-179",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: Admin actions: grant credits, set plans, delete users",
+    "target": {
+      "page": "updates",
+      "id": 179
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-180",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: App‑level credit system with monthly reset and ledger",
+    "target": {
+      "page": "updates",
+      "id": 180
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-181",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: YouTube Shorts added to pipeline",
+    "target": {
+      "page": "updates",
+      "id": 181
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-182",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: DB‑backed infinite scroll in Discover",
+    "target": {
+      "page": "updates",
+      "id": 182
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-183",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: ScrapeCreators pipeline live with dedupe + scoring",
+    "target": {
+      "page": "updates",
+      "id": 183
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-184",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: Analyze by URL with real benchmarks",
+    "target": {
+      "page": "updates",
+      "id": 184
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-185",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: Landing sections render real covered videos",
+    "target": {
+      "page": "updates",
+      "id": 185
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-186",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "CreatorIQ: Template‑based idea generator",
+    "target": {
+      "page": "updates",
+      "id": 186
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-187",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "ListenFirst: ListenFirst launches new app for Hootsuite App Marketplace",
+    "target": {
+      "page": "updates",
+      "id": 187
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-188",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Semrush launches API v3 and v4 for competitor, SEO, traffic, and local marketing data integration",
+    "target": {
+      "page": "updates",
+      "id": 188
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-189",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Review Management API enables automated review reply generation",
+    "target": {
+      "page": "updates",
+      "id": 189
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-190",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Google Business Profile Tool API provides programmatic access to GBP data",
+    "target": {
+      "page": "updates",
+      "id": 190
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-191",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Semrush MCP server allows direct integration of AI tools",
+    "target": {
+      "page": "updates",
+      "id": 191
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-192",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Updated documentation formats for AI assistants",
+    "target": {
+      "page": "updates",
+      "id": 192
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-193",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Semrush: Trends API added to Semrush API suite for market trend data",
+    "target": {
+      "page": "updates",
+      "id": 193
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-194",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "ChatGPT: GPT‑6.3 Astra rolls out in ChatGPT",
+    "target": {
+      "page": "updates",
+      "id": 194
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-195",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "ChatGPT: Video Understanding with GPT‑6.3 Astra",
+    "target": {
+      "page": "updates",
+      "id": 195
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-196",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "ChatGPT: Audio Understanding with GPT‑6.3 Astra",
+    "target": {
+      "page": "updates",
+      "id": 196
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-197",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "ChatGPT: Shop ChatGPT Images designs as custom merchandise",
+    "target": {
+      "page": "updates",
+      "id": 197
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-198",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "VwD: Creator Discovery expands searchable creator pool to over 2.5 M creators",
+    "target": {
+      "page": "updates",
+      "id": 198
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-199",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "VwD: Creator Discovery includes five free searches before token purchase required",
+    "target": {
+      "page": "updates",
+      "id": 199
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-200",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Sprinklr: Unified Analytics – New Dimensions and Multi‑Select Custom Field Reporting",
+    "target": {
+      "page": "updates",
+      "id": 200
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "upd-201",
+    "date": "2026-12-13T11:58:26.436Z",
+    "type": "update",
+    "text": "Sprinklr: Enhanced Ads Manager Copilot – Permission‑Aware Insights and UI Refresh",
+    "target": {
+      "page": "updates",
+      "id": 201
+    },
+    "source": "scan",
+    "runType": "Automatic (weekly)"
+  },
+  {
+    "id": "trend-GPT‑6.3 Astra-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Muse Charm",
+    "text": "GPT‑6.3 Astra",
     "target": {
       "page": "trending",
-      "name": "Muse Charm"
+      "name": "GPT‑6.3 Astra"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Messenger Kids integration into Messenger-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-Scam Alert on WhatsApp-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Messenger Kids integration into Messenger",
+    "text": "Scam Alert on WhatsApp",
     "target": {
       "page": "trending",
-      "name": "Messenger Kids integration into Messenger"
+      "name": "Scam Alert on WhatsApp"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Instagram integration for Facebook Dating profiles-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-Geminiforce-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Instagram integration for Facebook Dating profiles",
+    "text": "Geminiforce",
     "target": {
       "page": "trending",
-      "name": "Instagram integration for Facebook Dating profiles"
+      "name": "Geminiforce"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-ChatGPTforce-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-Alto AI Agent-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "ChatGPTforce",
+    "text": "Alto AI Agent",
     "target": {
       "page": "trending",
-      "name": "ChatGPTforce"
+      "name": "Alto AI Agent"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Claude Fable 5.2 and Claude Mythos 5.2-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-On-Premises Knowledge Integration for Microsoft Copilot-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Claude Fable 5.2 and Claude Mythos 5.2",
+    "text": "On-Premises Knowledge Integration for Microsoft Copilot",
     "target": {
       "page": "trending",
-      "name": "Claude Fable 5.2 and Claude Mythos 5.2"
+      "name": "On-Premises Knowledge Integration for Microsoft Copilot"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Dots agent for ChatGPT Plus-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-Instinct app launch-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Dots agent for ChatGPT Plus",
+    "text": "Instinct app launch",
     "target": {
       "page": "trending",
-      "name": "Dots agent for ChatGPT Plus"
+      "name": "Instinct app launch"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Anthropic Claude on‑premises via AWS-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
+    "id": "trend-Gemini auto‑apply AI skills in Chrome-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Anthropic Claude on‑premises via AWS",
+    "text": "Gemini auto‑apply AI skills in Chrome",
     "target": {
       "page": "trending",
-      "name": "Anthropic Claude on‑premises via AWS"
+      "name": "Gemini auto‑apply AI skills in Chrome"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "issue-OpenAI, Anthropic-New cryptography vulnerabilities discovered in OpenAI and Anthropic models-2026-12-06T06:04:49.457Z",
-    "date": "2026-12-06T06:04:49.457Z",
-    "type": "issue",
-    "text": "OpenAI, Anthropic: New cryptography vulnerabilities discovered in OpenAI and Anthropic models",
-    "target": {
-      "page": "issues",
-      "key": "OpenAI, Anthropic|New cryptography vulnerabilities discovered in OpenAI and Anthropic models"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-136",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "Meltwater: Instagram engagement metrics added to Klear",
-    "target": {
-      "page": "updates",
-      "id": 136
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-137",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "Semrush: Keyword API v4 launched",
-    "target": {
-      "page": "updates",
-      "id": 137
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-138",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "Siftsy: Broader email customization capabilities",
-    "target": {
-      "page": "updates",
-      "id": 138
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-139",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "Siftsy: Improved document‑deletion responsiveness for high‑task documents",
-    "target": {
-      "page": "updates",
-      "id": 139
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-140",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "Siftsy: Signing experience UI enhancements for multi‑screen usability",
-    "target": {
-      "page": "updates",
-      "id": 140
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-141",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "ChatGPT: GPT‑6.2 rolls out in the Chat tab for Plus, Pro, Business and Enterprise tiers",
-    "target": {
-      "page": "updates",
-      "id": 141
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-142",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "VwD: New filter dimensions added to Creator Discovery",
-    "target": {
-      "page": "updates",
-      "id": 142
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-143",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "VwD: Creator Discovery supports search across 2.5M+ creators",
-    "target": {
-      "page": "updates",
-      "id": 143
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "upd-144",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "update",
-    "text": "VwD: First five Discovery searches are free",
-    "target": {
-      "page": "updates",
-      "id": 144
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-GPT-6 protein‑design capability-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
+    "id": "trend-Instinct on Google Messages with RCS-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "GPT-6 protein‑design capability",
+    "text": "Instinct on Google Messages with RCS",
     "target": {
       "page": "trending",
-      "name": "GPT-6 protein‑design capability"
+      "name": "Instinct on Google Messages with RCS"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Astra planetary‑search tool-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
+    "id": "trend-Sunflower AI email app-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Astra planetary‑search tool",
+    "text": "Sunflower AI email app",
     "target": {
       "page": "trending",
-      "name": "Astra planetary‑search tool"
+      "name": "Sunflower AI email app"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
   },
   {
-    "id": "trend-Direct messaging app-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
+    "id": "trend-World Mechanics platform launch-2026-12-13T11:58:26.436Z",
+    "date": "2026-12-13T11:58:26.436Z",
     "type": "trending",
-    "text": "Direct messaging app",
+    "text": "World Mechanics platform launch",
     "target": {
       "page": "trending",
-      "name": "Direct messaging app"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "trending",
-    "text": "Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric",
-    "target": {
-      "page": "trending",
-      "name": "Trusted Enterprise Data integration with Microsoft Copilot, Foundry, and Fabric"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "trending",
-    "text": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot",
-    "target": {
-      "page": "trending",
-      "name": "GPT-6.2 Sol and GPT-6.2 Astra in Microsoft Copilot"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-ChatGPT merges Chat and Work modes-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "trending",
-    "text": "ChatGPT merges Chat and Work modes",
-    "target": {
-      "page": "trending",
-      "name": "ChatGPT merges Chat and Work modes"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-Muse AI assistant in Instagram DMs-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "trending",
-    "text": "Muse AI assistant in Instagram DMs",
-    "target": {
-      "page": "trending",
-      "name": "Muse AI assistant in Instagram DMs"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "trend-Pinterest parental AI‑content limits for teens-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "trending",
-    "text": "Pinterest parental AI‑content limits for teens",
-    "target": {
-      "page": "trending",
-      "name": "Pinterest parental AI‑content limits for teens"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "issue-ChatGPT-Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "issue",
-    "text": "ChatGPT: Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work",
-    "target": {
-      "page": "issues",
-      "key": "ChatGPT|Heavy ChatGPT users may hit limits sooner as OpenAI merges Chat and Work"
-    },
-    "source": "scan",
-    "runType": "Automatic (weekly)"
-  },
-  {
-    "id": "issue-Character.AI-Character.AI’s plan to auction off users’ private chats challenged by state AGs-2026-11-29T05:53:52.162Z",
-    "date": "2026-11-29T05:53:52.162Z",
-    "type": "issue",
-    "text": "Character.AI: Character.AI’s plan to auction off users’ private chats challenged by state AGs",
-    "target": {
-      "page": "issues",
-      "key": "Character.AI|Character.AI’s plan to auction off users’ private chats challenged by state AGs"
+      "name": "World Mechanics platform launch"
     },
     "source": "scan",
     "runType": "Automatic (weekly)"
