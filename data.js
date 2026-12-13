@@ -3721,7 +3721,7 @@ const UPDATES = [
   }
 ];
 
-const TRENDING_REFRESHED_AT = "2026-12-13"; // updated by scripts/scan.mjs
+const TRENDING_REFRESHED_AT = "2026-12-13";
 const TRENDING = [
   {
     "name": "GPT‑6.3 Astra",
@@ -3875,7 +3875,7 @@ const TRENDING = [
   }
 ];
 
-const ISSUES_REFRESHED_AT = "2026-12-13"; // manually curated — see README
+const ISSUES_REFRESHED_AT = "2026-12-13";
 const ISSUES = [
   {
     "tool": "OpenAI, Anthropic",
@@ -3918,12 +3918,12 @@ const ISSUES = [
 const SCAN_META = {
   "lastRun": "2026-12-13T12:03:14.151Z",
   "runType": "Automatic (weekly)"
-};
+}; // written by scripts/scan.mjs — untouched here
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
-  "lastRun": "2026-12-13T04:16:52.562Z"
-}; // written by scripts/inbox.mjs
+  "lastRun": "2026-12-13T21:18:07.656Z"
+};
 
 const NOTIFICATIONS = [
   {
