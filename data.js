@@ -4859,7 +4859,7 @@ const SCAN_META = {
 
 const INBOX_PROCESSED = ["9/23/2026 18:01:25","9/23/2026 18:11:44","9/23/2026 18:28:50","9/24/2026 7:39:03"]; // written by scripts/inbox.mjs — do not edit by hand
 const INBOX_META = {
-  "lastRun": "2027-01-01T06:29:21.311Z"
+  "lastRun": "2027-01-01T19:44:11.238Z"
 };
 
 const NOTIFICATIONS = [
